@@ -1,6 +1,13 @@
 """Entry for make.fun competition u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b.
 
 Writes one real-life error-message line to /output/entry.txt (gate: 25 words).
+
+Why this line: error 404 is the one code everybody already knows,
+so motivation not found needs no explanation. The file existing
+somewhere is the cruel part, like every lost document. A folder
+labelled Monday is where good intentions get archived. Nobody
+opening it since March gives the joke a specific, lived-in date.
+Deadpan, short, and the code and the punchline pull together.
 """
 import os
 
